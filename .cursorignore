@@ -1,0 +1,14 @@
+﻿# Generated / runtime caches only
+cache/
+data/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Telegram session (sensitive auth state)
+*.session
+*.session-journal
+session.session

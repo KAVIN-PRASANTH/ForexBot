@@ -1,0 +1,28 @@
+# FXNEW — global Python dependencies (bot + FastAPI + D1 storage)
+# Install from project root: pip install -r requirements.txt
+
+# Core Trading & Market Data
+MetaTrader5>=5.0.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Telegram Integration
+telethon>=1.33.0
+python-dotenv>=1.0.0
+pydantic-settings>=2.0.0
+
+# Async & Concurrency
+asyncio-contextmanager>=1.0.0
+
+# Logging & Monitoring
+python-dateutil>=2.8.2
+
+# Database Schema (Trade model)
+sqlalchemy>=2.0.0
+
+# Backend API
+fastapi>=0.110.0
+uvicorn>=0.27.0
+
+# Dev / Test
+pytest>=8.0.0

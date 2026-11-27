@@ -1,0 +1,24 @@
+"""Configuration module for FX Trading Bot"""
+from .settings import (
+    API_ID,
+    API_HASH,
+    CHANNELS,
+    ELIZFXACADEMY_TELEGRAM_PEER_ID,
+    LOT_SIZE,
+    FIXED_RISK_USD,
+    TRADE_ANALYTICS_ENABLED,
+    SIGNAL_NOTEBOOK_ENABLED,
+    SIGNAL_NOTEBOOK_REL_PATH,
+)
+
+__all__ = [
+    "API_ID",
+    "API_HASH",
+    "CHANNELS",
+    "ELIZFXACADEMY_TELEGRAM_PEER_ID",
+    "LOT_SIZE",
+    "FIXED_RISK_USD",
+    "TRADE_ANALYTICS_ENABLED",
+    "SIGNAL_NOTEBOOK_ENABLED",
+    "SIGNAL_NOTEBOOK_REL_PATH",
+]

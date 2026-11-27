@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fxnew-backend"
+version = "0.1.0"
+description = "Cloud-ready backend scaffold for FXNEW trade analytics"
+readme = "README.md"
+requires-python = ">=3.12"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["../requirements.txt"] }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
